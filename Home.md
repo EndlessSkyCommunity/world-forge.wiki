@@ -14,3 +14,5 @@ This is a work in progress (the wiki as well as the plugin itself)
 ### In development:
 * a system where you can spawn enemies via missions, or each other fighting ships in order to test, as well as whole fleets.(Progress: systems and stuff set up, missions missing so far)
 * Some sort of super-map-reveal
+
+![Beware of the Capabilities of World Forge](http://images.akamai.steamusercontent.com/ugc/198554277143906532/6E6EAE2FD42095555BACF6CBC80DF59F51825C72/)
